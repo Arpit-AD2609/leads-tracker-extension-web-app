@@ -1,0 +1,29 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Firebase credentials
+serviceAccountKey.json
+firebase-adminsdk-*.json
+
+# Firebase cache and logs
+.firebase/
+firebase-debug.log*
+
+# Netlify local configuration
+.netlify/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log

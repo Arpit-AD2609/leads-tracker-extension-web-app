@@ -1,0 +1,194 @@
+
+/* Define reusable theme colors */
+:root {
+    --purple: #7c3aed;
+    --indigo: #4f46e5;
+    --blue: #3b82f6;
+    --background: #f7f8fc;
+    --white: #ffffff;
+    --text: #252442;
+    --border: #dedbef;
+}
+
+/* Include padding and borders in element widths */
+* {
+    box-sizing: border-box;
+}
+
+/* Main website appearance */
+body {
+    margin: 0 auto;
+    padding: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    width: 100%;
+    max-width: 850px;
+    min-height: 100vh;
+}
+
+/* Website heading */
+h1 {
+    font-size: 26px;
+    margin: 0 0 8px;
+    color: var(--text);
+    letter-spacing: -1px;
+}
+
+/* Subtitle */
+.subtitle {
+    color: #77758b;
+    font-size: 14px;
+    margin: 0 0 24px;
+}
+
+/* Input field */
+input {
+    width: 100%;
+    padding: 14px 16px;
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 12px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+/* Input placeholder */
+input::placeholder {
+    color: #9895ad;
+}
+
+/* Highlight the input when selected */
+input:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.10);
+}
+
+/* General button styling */
+button {
+    background: linear-gradient(
+        135deg,
+        var(--purple),
+        var(--indigo)
+    );
+    color: white;
+    padding: 12px 18px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    margin: 0 4px 6px 0;
+    transition: all 0.2s ease;
+    box-shadow: 0 3px 8px rgba(79, 70, 229, 0.15);
+}
+
+/* Button hover animation */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(79, 70, 229, 0.25);
+}
+
+/* Button click animation */
+button:active {
+    transform: translateY(0);
+}
+
+/* Blue gradient for the SAVE TAB button */
+#tab-btn {
+    background: linear-gradient(
+        135deg,
+        var(--indigo),
+        var(--blue)
+    );
+}
+
+/* Outlined DELETE ALL button */
+#delete-btn {
+    background: var(--white);
+    color: var(--purple);
+    border: 1px solid #d8cff5;
+    box-shadow: none;
+}
+
+/* Delete button hover effect */
+#delete-btn:hover {
+    background: #fef2f2;
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+/* List containing the saved leads */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 24px;
+}
+
+/* Individual saved lead cards */
+li {
+    background: var(--white);
+    border: 1px solid #e9e7f3;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 6px rgba(37, 36, 66, 0.03);
+    transition: all 0.2s ease;
+}
+
+/* Lead card hover animation */
+li:hover {
+    border-color: #c4b5fd;
+    transform: translateX(3px);
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.07);
+}
+
+/* Saved website links */
+a {
+    color: var(--indigo);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+/* Add an arrow after each link */
+a::after {
+    content: " ↗";
+    color: var(--purple);
+}
+
+/* Link hover effect */
+a:hover {
+    color: var(--purple);
+    text-decoration: underline;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 480px) {
+    body {
+        padding: 16px;
+    }
+
+    button {
+        padding: 11px 10px;
+        font-size: 11px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+
+/* Disabled button styling */
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
