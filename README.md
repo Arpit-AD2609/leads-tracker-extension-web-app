@@ -13,9 +13,7 @@ A lightweight and responsive link management web application built using Vanilla
 
 [Launch Leads Tracker](https://cozy-yeot-a2ac50.netlify.app)
 
-## Project Preview
 
-![Leads Tracker Application](screenshots/leads-tracker-preview.png)
 
 ## Overview
 
